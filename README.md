@@ -12,7 +12,8 @@ I enjoy designing modern user interfaces, developing secure backend systems, int
 Currently, I'm focused on improving my backend engineering skills, system design knowledge, and problem-solving abilities while continuously building practical projects.
 
 
-Portfolio: https://iamshresth.tech/
+🌐 Portfolio:  [iamshresth.tech](https://iamshresth.tech/)
+
 
 ---
 
@@ -44,7 +45,6 @@ Portfolio: https://iamshresth.tech/
 <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
 <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
 <img src="https://img.shields.io/badge/REST_APIs-FF6C37?style=for-the-badge&logo=fastapi&logoColor=white" />
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
 <img src="https://img.shields.io/badge/bcrypt-004E89?style=for-the-badge&logo=letsencrypt&logoColor=white" />
 </p>
