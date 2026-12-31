@@ -71,76 +71,35 @@ Portfolio: https://iamshresth.tech/
 
 # 🚀 Featured Projects
 
-## 🏗️ [Blueprint AI](https://github.com/Shresth2929/BluePrint-AI)
-An AI-powered architectural visualization SaaS platform that converts 2D floor plans into realistic architectural visualizations using Gemini AI.
 
-**Highlights**
-- AI-powered image generation
-- Authentication
-- PostgreSQL + Prisma
-- Cloudinary Integration
-- Responsive UI
-- Production deployment
+### 1. 📈 [InvestOracle AI](https://github.com/Shresth2929/InvestOracle-AI)
+**AI-powered investment research platform** · *Nov 2025 – Feb 2026*
 
-**Tech Stack**
-<p align="left">
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" />
-<img src="https://img.shields.io/badge/Gemini_AI-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
-<img src="https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
-</p>
+- Generates AI-written stock analysis reports with interactive dashboards
+- Delivers live market data through the Finnhub API
+- Secure JWT authentication with persistent report storage
+- Dockerized frontend and backend, deployed on Vercel and Render
 
----
+`React` `TypeScript` `Node.js` `Express` `PostgreSQL` `Prisma` `Gemini AI` `Finnhub` `React Query` `Zustand` `Tailwind CSS` `Docker`
 
-## 📈 [InvestOracle AI](https://github.com/Shresth2929/InvestOracle-AI)
-An AI-powered investment research platform designed to generate intelligent investment reports using financial APIs and LLM workflows.
+### 2. 🎙️ [LeadSphere AI](https://github.com/Shresth2929/LeadSphere-AI)
+**AI-powered sales voice agent** · *Mar 2026 – Apr 2026*
 
-**Highlights**
-- AI-generated investment reports
-- Real-time financial market data
-- Secure authentication
-- Dockerized architecture
-- Interactive dashboards
+- Handles customer enquiries through a voice interface and generates post-call summaries
+- RAG pipeline (all-MiniLM-L6-v2 + ChromaDB) answers from uploaded company documents
+- BANT-based lead qualification, lead management and appointment scheduling
+- Sales analytics with a React + Vite frontend and FastAPI backend
 
-**Tech Stack**
-<p align="left">
-<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" />
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" />
-<img src="https://img.shields.io/badge/Gemini_AI-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/Finnhub_API-000000?style=flat-square&logo=stockx&logoColor=white" />
-</p>
+`Python` `FastAPI` `React` `Vite` `Gemini 2.5 Flash` `ChromaDB` `SQLite` `REST APIs` `Render` `Vercel`
 
----
+### 3. 🏗️ [BluePrint AI](https://github.com/Shresth2929/BluePrint-AI)
+**AI architectural visualization SaaS** · *Aug 2025 – Oct 2025*
 
-## 🎵 [Tunify](https://github.com/Shresth2929/tunify)
-A full-stack AI-powered music streaming platform featuring playlist management and personalized music recommendations.
+- Transforms 2D floor plans into photorealistic architectural visualizations
+- Clerk authentication and Cloudinary media storage
+- PostgreSQL + Prisma backend with a responsive Next.js UI
 
-**Highlights**
-- JWT Authentication
-- AI Playlist Recommendations
-- Playlist Management
-- Cloud Storage
-- REST APIs
-
-**Tech Stack**
-<p align="left">
-<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" />
-<img src="https://img.shields.io/badge/MongoDB_Atlas-47A248?style=flat-square&logo=mongodb&logoColor=white" />
-<img src="https://img.shields.io/badge/Gemini_AI-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
-<img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" />
-<img src="https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white" />
-</p>
+`Next.js` `React` `TypeScript` `Node.js` `PostgreSQL` `Prisma` `Gemini AI` `Clerk` `Cloudinary` `Zustand` `Tailwind CSS` `Vercel`
 
 ---
 
